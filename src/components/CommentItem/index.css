@@ -1,0 +1,147 @@
+.amber {
+  background-color: #f59e0b;
+}
+
+.blue {
+  background-color: #0b69ff;
+}
+
+.orange {
+  background-color: #f97316;
+}
+
+.emerald {
+  background-color: #10b981;
+}
+
+.teal {
+  background-color: #14b8a6;
+}
+
+.red {
+  background-color: #b91c1c;
+}
+
+.light-blue {
+  background-color: #0ea5e9;
+}
+
+/* Write your CSS here */
+.profile {
+  display: flex;
+  align-items: flex-start; /* keep name aligned at top */
+  gap: 15px;
+  flex-wrap: wrap; /* ensures it breaks properly on small devices */
+}
+
+.profile-logo {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 500;
+  flex-shrink: 0; /* prevents shrinking */
+}
+
+/* Name + Time */
+.name-container {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap; /* wrap if too long */
+  gap: 10px;
+}
+
+.profiler-name {
+  color: #1e293b;
+  font-weight: 500;
+  font-size: 18px;
+  word-break: break-word; /* wrap long words */
+  max-width: 100%; /* don’t overflow */
+}
+
+.time {
+  color: #94a3b8;
+  font-size: 14px;
+  flex-shrink: 0; /* keep time readable */
+}
+
+/* Comment Text */
+.description {
+  margin-top: -5px;
+  color: #475569;
+  font-size: 16px;
+  font-family: Roboto, sans-serif;
+  word-break: break-word; /* handles very long words */
+  white-space: normal; /* allow multi-line wrapping */
+}
+
+/* Buttons */
+.btns {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.like-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.like-logo {
+  width: 20px;
+}
+
+.btn-name {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.btn-name.active {
+  color: #0b69ff;
+  font-weight: 600;
+}
+
+.delete-btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.delete-logo {
+  width: 20px;
+}
+
+/* Comment Box */
+.item-container {
+  padding: 15px 0;
+  width: 100%; /* always fill width */
+  max-width: 100%;
+  overflow-wrap: break-word; /* prevent overflow */
+  word-wrap: break-word;
+  border-bottom: 1px solid #cbd2d9;
+}
+
+/* Mobile Fix */
+@media screen and (max-width: 576px) {
+  .profile {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  .name-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
